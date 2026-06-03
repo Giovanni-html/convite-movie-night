@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noite de Cinema</title>
+    <link rel="stylesheet" href="/src/style.css">
+  </head>
+  <body class="bg-gradient-custom text-white">
+    <div id="app" class="w-full">
+      <!-- Section 1: Convite -->
+      <section id="section-1" class="section-container">
+        <div id="invite-card" class="glass-panel p-8 rounded-3xl text-center w-[90%] max-w-[400px] mx-auto z-10 relative min-h-[320px] flex flex-col justify-center items-center overflow-hidden">
+          <h1 class="text-4xl md:text-5xl font-bold mb-6 text-brand-yellow">Oii meu amor</h1>
+          <p class="text-xl md:text-2xl mb-12">Aceita uma noite de filmes na minha casa comigo?</p>
+          
+          <div class="w-full flex justify-center gap-6 mt-4">
+            <button id="btn-yes" class="btn-primary text-xl px-8 w-32 transition-all duration-300">Sim!</button>
+            <button id="btn-no" class="btn-secondary text-xl px-8 w-32 transition-all duration-300 z-50">Não</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Filme 1 -->
+      <section id="section-2" class="section-container">
+        <div class="text-center w-full max-w-5xl px-4">
+          <h2 class="text-3xl md:text-4xl font-bold mb-8 text-brand-lilac">Aqui você pode escolher o primeiro filme tá amor</h2>
+          <div class="flex flex-row overflow-x-auto snap-x snap-mandatory gap-6 w-full max-w-full pt-10 pb-12 px-[12.5vw] md:justify-center hide-scrollbar carousel-fade">
+            <div class="option-card glass-panel rounded-3xl p-4 flex flex-col items-center shrink-0 w-[75vw] max-w-[280px] snap-center" data-step="1" data-value="Devorador de Estrelas">
+              <div class="w-full aspect-[2/3] bg-brand-dark/50 rounded-2xl mb-4 overflow-hidden border border-white/10 shadow-lg">
+                <img src="/filme1.jpg" alt="Devorador de Estrelas" class="w-full h-full object-cover" />
+              </div>
+              <h3 class="text-xl font-bold text-center">Devorador de Estrelas</h3>
+            </div>
+            <div class="option-card glass-panel rounded-3xl p-4 flex flex-col items-center shrink-0 w-[75vw] max-w-[280px] snap-center" data-step="1" data-value="La La Land">
+              <div class="w-full aspect-[2/3] bg-brand-dark/50 rounded-2xl mb-4 overflow-hidden border border-white/10 shadow-lg">
+                <img src="/filme2.webp" alt="La La Land" class="w-full h-full object-cover" />
+              </div>
+              <h3 class="text-xl font-bold text-center">La La Land</h3>
+            </div>
+            <div class="option-card glass-panel rounded-3xl p-4 flex flex-col items-center shrink-0 w-[75vw] max-w-[280px] snap-center" data-step="1" data-value="Como Eu Era Antes de Você">
+              <div class="w-full aspect-[2/3] bg-brand-dark/50 rounded-2xl mb-4 overflow-hidden border border-white/10 shadow-lg">
+                <img src="/filme3.jpg" alt="Como Eu Era Antes de Você" class="w-full h-full object-cover" />
+              </div>
+              <h3 class="text-xl font-bold text-center leading-tight">Como Eu Era<br/>Antes de Você</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Filme 2 -->
+      <section id="section-3" class="section-container">
+        <div class="text-center w-full max-w-5xl px-4">
+          <h2 class="text-3xl md:text-4xl font-bold mb-8 text-brand-lilac">Aqui o segundo filme meu bem</h2>
+          <div class="flex flex-row overflow-x-auto snap-x snap-mandatory gap-6 w-full max-w-full pt-10 pb-12 px-[12.5vw] md:justify-center hide-scrollbar carousel-fade">
+            <div class="option-card glass-panel rounded-3xl p-4 flex flex-col items-center shrink-0 w-[75vw] max-w-[280px] snap-center" data-step="2" data-value="Enrolados">
+              <div class="w-full aspect-[2/3] bg-brand-dark/50 rounded-2xl mb-4 overflow-hidden border border-white/10 shadow-lg">
+                <img src="/filme4.webp" alt="Enrolados" class="w-full h-full object-cover" />
+              </div>
+              <h3 class="text-xl font-bold text-center">Enrolados</h3>
+            </div>
+            <div class="option-card glass-panel rounded-3xl p-4 flex flex-col items-center shrink-0 w-[75vw] max-w-[280px] snap-center" data-step="2" data-value="Frozen">
+              <div class="w-full aspect-[2/3] bg-brand-dark/50 rounded-2xl mb-4 overflow-hidden border border-white/10 shadow-lg">
+                <img src="/filme5.jpg" alt="Frozen" class="w-full h-full object-cover" />
+              </div>
+              <h3 class="text-xl font-bold text-center">Frozen</h3>
+            </div>
+            <div class="option-card glass-panel rounded-3xl p-4 flex flex-col items-center shrink-0 w-[75vw] max-w-[280px] snap-center" data-step="2" data-value="Lilo & Stitch">
+              <div class="w-full aspect-[2/3] bg-brand-dark/50 rounded-2xl mb-4 overflow-hidden border border-white/10 shadow-lg">
+                <img src="/filme6.jpg" alt="Lilo e Stitch" class="w-full h-full object-cover" />
+              </div>
+              <h3 class="text-xl font-bold text-center">Lilo & Stitch</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Salgado -->
+      <section id="section-4" class="section-container">
+        <div class="text-center w-full max-w-5xl px-4">
+          <h2 class="text-3xl md:text-4xl font-bold mb-8 text-brand-lilac">E agora a comida né, o que é um filme sem um lanchinho</h2>
+          <div class="flex flex-row overflow-x-auto snap-x snap-mandatory gap-6 w-full max-w-full pt-10 pb-12 px-[12.5vw] md:justify-center hide-scrollbar carousel-fade">
+            <div class="option-card glass-panel rounded-3xl p-4 flex flex-col items-center shrink-0 w-[75vw] max-w-[280px] snap-center" data-step="3" data-value="Esfirra">
+              <div class="w-full aspect-square bg-brand-dark/50 rounded-2xl mb-4 overflow-hidden border border-white/10 shadow-lg">
+                <img src="/esfirra.png" alt="Esfirra Caseira" class="w-full h-full object-cover" />
+              </div>
+              <h3 class="text-2xl font-bold text-center">Esfirra</h3>
+              <p class="text-brand-yellow text-sm font-bold mt-1">Feita em casa 👩‍🍳</p>
+            </div>
+            <div class="option-card glass-panel rounded-3xl p-4 flex flex-col items-center shrink-0 w-[75vw] max-w-[280px] snap-center" data-step="3" data-value="Hambúrguer">
+              <div class="w-full aspect-square bg-brand-dark/50 rounded-2xl mb-4 overflow-hidden border border-white/10 shadow-lg">
+                <img src="/hamburguer.png" alt="Hambúrguer Caseiro" class="w-full h-full object-cover" />
+              </div>
+              <h3 class="text-2xl font-bold text-center">Hambúrguer</h3>
+              <p class="text-brand-yellow text-sm font-bold mt-1">Feito em casa 👩‍🍳</p>
+            </div>
+            <div class="option-card glass-panel rounded-3xl p-4 flex flex-col items-center shrink-0 w-[75vw] max-w-[280px] snap-center" data-step="3" data-value="Bauru">
+              <div class="w-full aspect-square bg-brand-dark/50 rounded-2xl mb-4 overflow-hidden border border-white/10 shadow-lg">
+                <img src="/bauru.png" alt="Bauru Caseiro" class="w-full h-full object-cover" />
+              </div>
+              <h3 class="text-2xl font-bold text-center">Bauru</h3>
+              <p class="text-brand-yellow text-sm font-bold mt-1">Feito em casa 👩‍🍳</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Doce -->
+      <section id="section-5" class="section-container">
+        <div class="text-center w-full max-w-5xl px-4">
+          <h2 class="text-3xl md:text-4xl font-bold mb-8 text-brand-lilac">Agora a parte que você mais gosta... O DOCINHO</h2>
+          <div class="flex flex-row overflow-x-auto snap-x snap-mandatory gap-6 w-full max-w-full pt-10 pb-12 px-[12.5vw] md:justify-center hide-scrollbar carousel-fade">
+            <div class="option-card glass-panel rounded-3xl p-4 flex flex-col items-center shrink-0 w-[75vw] max-w-[280px] snap-center" data-step="4" data-value="Brigadeiro">
+              <div class="w-full aspect-square bg-brand-dark/50 rounded-2xl mb-4 overflow-hidden border border-white/10 shadow-lg">
+                <img src="/brigadeiro.png" alt="Brigadeiro" class="w-full h-full object-cover" />
+              </div>
+              <h3 class="text-2xl font-bold text-center">Brigadeiro</h3>
+            </div>
+            <div class="option-card glass-panel rounded-3xl p-4 flex flex-col items-center shrink-0 w-[75vw] max-w-[280px] snap-center" data-step="4" data-value="Cookie">
+              <div class="w-full aspect-square bg-brand-dark/50 rounded-2xl mb-4 overflow-hidden border border-white/10 shadow-lg">
+                <img src="/cookie.png" alt="Cookie" class="w-full h-full object-cover" />
+              </div>
+              <h3 class="text-2xl font-bold text-center">Cookie</h3>
+            </div>
+            <div class="option-card glass-panel rounded-3xl p-4 flex flex-col items-center shrink-0 w-[75vw] max-w-[280px] snap-center" data-step="4" data-value="Bolo de Cenoura">
+              <div class="w-full aspect-square bg-brand-dark/50 rounded-2xl mb-4 overflow-hidden border border-white/10 shadow-lg">
+                <img src="/bolo.png" alt="Bolo de Cenoura" class="w-full h-full object-cover" />
+              </div>
+              <h3 class="text-2xl font-bold text-center">Bolo de Cenoura</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Final -->
+      <section id="section-6" class="section-container">
+        <div class="glass-panel p-10 rounded-3xl text-center max-w-2xl mx-4">
+          <h2 class="text-4xl md:text-5xl font-bold mb-8 text-brand-yellow">Encontro Marcado</h2>
+          <div class="grid grid-cols-2 gap-4 bg-black/20 p-4 rounded-2xl mb-8 w-full max-w-sm mx-auto">
+            <div class="flex flex-col items-center">
+              <span class="text-xs font-bold mb-1 text-brand-lilac">1º Filme</span>
+              <div class="w-full aspect-[2/3] bg-brand-dark rounded-xl overflow-hidden shadow-md">
+                <img id="res-img-filme1" src="" class="w-full h-full object-cover" />
+              </div>
+            </div>
+            <div class="flex flex-col items-center">
+              <span class="text-xs font-bold mb-1 text-brand-lilac">2º Filme</span>
+              <div class="w-full aspect-[2/3] bg-brand-dark rounded-xl overflow-hidden shadow-md">
+                <img id="res-img-filme2" src="" class="w-full h-full object-cover" />
+              </div>
+            </div>
+            <div class="flex flex-col items-center">
+              <span class="text-xs font-bold mb-1 text-brand-yellow">Salgado</span>
+              <div class="w-full aspect-square bg-brand-dark rounded-xl overflow-hidden shadow-md">
+                <img id="res-img-salgado" src="" class="w-full h-full object-cover" />
+              </div>
+            </div>
+            <div class="flex flex-col items-center">
+              <span class="text-xs font-bold mb-1 text-brand-yellow">Doce</span>
+              <div class="w-full aspect-square bg-brand-dark rounded-xl overflow-hidden shadow-md">
+                <img id="res-img-doce" src="" class="w-full h-full object-cover" />
+              </div>
+            </div>
+          </div>
+          
+          <button id="btn-whatsapp" class="btn-primary w-full max-w-xs mx-auto text-lg mb-4">Me manda mensagem amor</button>
+        </div>
+      </section>
+
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

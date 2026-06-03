@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Solid Yellow Ticket Body -->
+  <path d="M 15 20 
+           L 85 20 
+           L 85 35 
+           A 15 15 0 0 0 85 65 
+           L 85 80 
+           L 15 80 
+           L 15 65 
+           A 15 15 0 0 0 15 35 
+           L 15 20 Z" 
+        fill="#FCD34D" />
+        
+  <!-- Dark Purple Perforated Line -->
+  <line x1="70" y1="20" x2="70" y2="80" stroke="#4C1D95" stroke-width="6" stroke-dasharray="8 6" />
+  
+  <!-- Central Icon (Little Play Triangle) -->
+  <polygon points="35,35 60,50 35,65" fill="#4C1D95" />
+</svg>

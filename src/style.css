@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden; /* Lock scroll */
+  background-color: #2E1065; /* brand-dark */
+  color: white;
+  scroll-behavior: smooth;
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Hide scrollbar for a cleaner look */
+::-webkit-scrollbar {
+  display: none;
+}
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.section-container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.bg-gradient-custom {
+  background: radial-gradient(circle at top left, #6B21A8, transparent 40%),
+              radial-gradient(circle at bottom right, #D8B4E2, transparent 40%);
+  background-color: #2E1065;
+}
+
+/* Option card hover effect */
+.option-card {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.option-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(216, 180, 226, 0.3); /* lilac glow */
+  border-color: #FCD34D; /* yellow border */
+}
+.option-card.selected {
+  border-color: #FCD34D;
+  box-shadow: 0 0 20px rgba(252, 211, 77, 0.5);
+  transform: scale(1.05);
+}
+
+/* Carousel Edge Fade */
+.carousel-fade {
+  -webkit-mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+  mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+}
+
+/* Button styles */
+.btn-primary {
+  @apply bg-brand-yellow text-brand-dark font-bold py-3 px-8 rounded-full shadow-lg transition-transform hover:scale-105 active:scale-95;
+}
+.btn-secondary {
+  @apply bg-brand-lilac text-brand-dark font-bold py-3 px-8 rounded-full shadow-lg transition-transform hover:scale-105 active:scale-95;
+}
